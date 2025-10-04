@@ -1,0 +1,180 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NVIDIA Semiconductors</title>
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans text-gray-800 bg-gray-100">
+
+  <!-- HEADER -->
+  <header class="bg-white border-b border-gray-200 sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-3">
+      <a href="#home" class="text-2xl font-bold text-[#76b900]">NVIDIA</a>
+      <nav id="navMenu" class="hidden md:flex gap-6">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#brands" class="nav-link">Brands</a>
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#store" class="nav-link">Store</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button id="menuBtn" class="block md:hidden text-2xl">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero-section relative">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1616531770192-6d963f3e3765?w=1600')] bg-cover bg-center opacity-20"></div>
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 px-4 relative z-10">
+      <div class="flex flex-col justify-center animate-fadeIn">
+        <h1 class="text-4xl font-bold mb-4 text-[#76b900]">Reliable Products. Trusted Supply Chain.</h1>
+        <p class="text-lg text-gray-200 mb-6">We source chips and electronic components from leading foundries across the globe.</p>
+        <div class="space-x-6">
+          <a href="#contact" class="btn-primary">Request a Quote</a>
+          <a href="#categories" class="btn-outline">Explore Chips</a>
+        </div>
+      </div>
+      <div class="flex justify-center animate-fadeInDelay">
+        <img src="imge/logo.png" alt="Semiconductor Chip" class="rounded-lg shadow-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="section-title">Popular Categories</h2>
+      <div class="grid grid-cols-2 md:grid-cols-6 gap-6 text-center">
+        <div class="card reveal">
+          <img src="imge/logic.jpg" class="h-20 mx-auto mb-3" alt="">
+          Logic Chips
+        </div>
+        <div class="card reveal">
+          <img src="imge/memory_chip.jpg" class="h-20 mx-auto mb-3" alt="">
+          Memory Chips
+        </div>
+        <div class="card reveal">
+          <img src="imge/asic.jpg" class="h-20 mx-auto mb-3" alt="">
+          ASICs
+        </div>
+        <div class="card reveal">
+          <img src="imge/socs.jpg" class="h-20 mx-auto mb-3" alt="">
+          SoCs
+        </div>
+        <div class="card reveal">
+          <img src="imge/analog_ic.jpeg" class="h-20 mx-auto mb-3" alt="">
+          Analog ICs
+        </div>
+        <div class="card reveal">
+          <img src="imge/digital.jpg" class="h-20 mx-auto mb-3" alt="">
+          Digital ICs
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS -->
+  <section id="brands" class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="section-title">Our Partners & Foundry Brands</h2>
+      <div class="grid grid-cols-2 md:grid-cols-6 gap-6 items-center reveal">
+        <img src="imge/tsmc.jpg" class="brand-logo" alt="TSMC">
+        <img src="imge/samsung.png" class="brand-logo" alt="Samsung">
+        <img src="imge/globalfoundries.png" class="brand-logo" alt="GlobalFoundries">
+        <img src="imge/micron.jpg" class="brand-logo" alt="Micron">
+        <img src="imge/skhynix.png" class="brand-logo" alt="SK Hynix">
+        <img src="imge/umc.jpg" class="brand-logo" alt="UMC">
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section id="solutions" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="section-title">Industry Applications</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card reveal">
+          <img src="imge/adas.jpg" class="h-20 mx-auto mb-3">
+          Automotive & Autonomy
+        </div>
+        <div class="card reveal">
+          <img src="imge/dcai.jpg" class="h-20 mx-auto mb-3">
+          Data Centers & AI
+        </div>
+        <div class="card reveal">
+          <img src="imge/ecd.png" class="h-20 mx-auto mb-3">
+          Embedded & Consumer Devices
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 px-4 items-center">
+      <div class="reveal">
+        <h2 class="section-title text-left">About NVIDIA Semiconductors</h2>
+        <p class="text-gray-600">At NVIDIA, we deliver advanced semiconductor solutions across logic, memory, analog, and digital domains. Our expertise enables breakthroughs in AI, high-performance computing, IoT, and more.</p>
+      </div>
+      <img src="imge/memorychipmodule.jpg" alt="Memory Chip Module" class="rounded-lg shadow-lg reveal">
+    </div>
+  </section>
+
+  <!-- STORE -->
+  <section id="store" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card reveal">
+          <img src="imge/lcxi.jpg" class="h-20 mx-auto mb-3">
+          NVIDIA Logic Core X1
+        </div>
+        <div class="card reveal">
+          <img src="imge/lpddr.jpg" class="h-20 mx-auto mb-3">
+          NVIDIA Memory Module LPDDR5
+        </div>
+        <div class="card reveal">
+          <img src="imge/socultraseries.jpg" class="h-20 mx-auto mb-3">
+          NVIDIA SoC Ultra Series
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 px-4">
+      <div class="reveal">
+        <h2 class="section-title text-left">Contact Us</h2>
+        <p class="text-gray-600">Email: contact@nvidia.com<br>Phone: +91-120-4746000</p>
+      </div>
+      <form id="contactForm" class="bg-white p-6 rounded-lg shadow space-y-4 reveal">
+        <input type="text" placeholder="Name" required class="form-input">
+        <input type="email" placeholder="Email" required class="form-input">
+        <textarea placeholder="Message" required class="form-input"></textarea>
+        <button type="submit" class="btn-primary w-full">Send</button>
+        <p id="formStatus" class="hidden text-green-600 font-medium">✅ Message sent successfully!</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-gray-400 text-center py-6 text-sm">
+    <p>© <span id="year"></span> NVIDIA Semiconductors —
+      <a href="#" class="footer-link">LinkedIn</a> |
+      <a href="#" class="footer-link">Twitter</a> |
+      <a href="#" class="footer-link">Facebook</a>
+    </p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
+ 

@@ -1,0 +1,54 @@
+
+/* Navigation */
+.nav-link {
+  @apply font-medium text-gray-700 hover:text-[#76b900];
+}
+
+/* Hero */
+.hero-section {
+  @apply relative bg-gradient-to-br from-black to-gray-900 text-white py-20 overflow-hidden;
+}
+
+/* Section titles */
+.section-title {
+  @apply text-2xl font-bold text-center text-gray-800 mb-10;
+}
+
+/* Cards */
+.card {
+  @apply bg-gray-50 p-6 md:p-8 rounded-lg shadow hover:shadow-lg text-center transition transform hover:-translate-y-1;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply inline-block px-6 py-3 bg-[#76b900] text-white rounded hover:bg-[#5a8c00] transition;
+}
+.btn-outline {
+  @apply inline-block px-6 py-3 border border-[#76b900] text-[#76b900] rounded hover:bg-[#5a8c00] hover:text-white transition;
+}
+
+/* Inputs */
+.form-input {
+  @apply w-full border border-gray-300 rounded p-2;
+}
+
+/* Footer */
+.footer-link {
+  @apply text-[#76b900] hover:text-white font-medium;
+}
+
+/* Brand logos */
+.brand-logo {
+  @apply h-10 mx-auto opacity-80 hover:opacity-100 transition;
+}
+
+/* Scroll Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
